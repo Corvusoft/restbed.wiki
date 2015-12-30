@@ -1,5 +1,5 @@
 1. Git clone the Restbed, for example: e:\restbed
-2. Download the ASIO: http://think-async.com/, usually it's named asio-1.xx.y.zip, extract it and rename to asio.
+2. Download the ASIO: http://think-async.com/, usually it's named asio-1.xx.y.zip, extract it and rename the folder to asio.
 3. Git clone the catch: https://github.com/philsquared/Catch
 4. Download the OPENSSL and compile it for X64 as the INSTALL.W64 file, Note, use the nt.mk for compile static library.
 5. Copy the libeay32.lib ssleay32.lib to restbed\dependency\openssl\out32dll
