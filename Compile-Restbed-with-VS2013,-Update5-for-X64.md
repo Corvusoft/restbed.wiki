@@ -112,6 +112,6 @@ cmake -DBUILD_SSL=ON -DBUILD_EXAMPLES=NO -G "Visual Studio 12 2013 Win64" -DBUIL
 			std::map< int, std::string > m_status_messages;
         };
 
-15. In the project settings, add the "BIULD_SSL"
+15. In the project settings, add the "BUILD"
 
 Done.
