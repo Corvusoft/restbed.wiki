@@ -1,4 +1,4 @@
-# Projects Using Restbed
+## Projects Using Restbed
 Please use this space to describe your project in as much or as little detail as you'd like.  We'd recommend at least the following information:
 
 *  Description - In 140 characters or less, what is the aim and/or problem the project will solve?
@@ -8,6 +8,6 @@ Please use this space to describe your project in as much or as little detail as
 
 Together we can build strong communities around our passion.
 
-# Projects
+## Projects
 
 [Template Project](https://github.com/Corvusoft/restbed/wiki/Template-Project) - C++, Thingamabob, with encryption.
