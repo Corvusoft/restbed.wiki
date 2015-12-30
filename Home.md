@@ -9,3 +9,5 @@ Please use this space to describe your project in as much or as little detail as
 Together we can build strong communities around our passion.
 
 # Projects
+
+[Template Project](https://github.com/Corvusoft/restbed/wiki/Template-Project) - C++, Thingamabob, with encryption.
