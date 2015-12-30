@@ -5,10 +5,10 @@
 5. Copy the libeay32.lib ssleay32.lib to restbed\dependency\openssl\out32dll
 6. Copy the inc32 folder to restbed\dependency\openssl\inc32
 7. Copy the asio folder to restbed\dependency\asio, please ensure the folder layout is: restbed\dependency\asio\asio\include\asio.hpp
-8. Copy the catch folder to restbed\dependency\catch, ensure the foler layout is: restbed\dependency\catch\include\catch.hpp
+8. Copy the catch folder to restbed\dependency\catch, ensure the folder layout is: restbed\dependency\catch\include\catch.hpp
 
 9. Run the Windows Command prompt, in the console window enter below command:
-cmake -DBUILD_SSL=ON -DBUILD_EXAMPLES=NO -G "Visual Studio 12 2013 Win64" -DBUILD_TESTS=NO -DBUILD_SSL=NO -DBUILD_SHARED=NO
+cmake -DBUILD_SSL=ON -DBUILD_EXAMPLES=NO -G "Visual Studio 12 2013 Win64" -DBUILD_TESTS=NO -DBUILD_SHARED=NO
 
 10. Open the restbest\restbed.sln by VS2013, in the uri.cpp file, comment out "using std::snprintf;"
 
@@ -112,5 +112,6 @@ cmake -DBUILD_SSL=ON -DBUILD_EXAMPLES=NO -G "Visual Studio 12 2013 Win64" -DBUIL
 			std::map< int, std::string > m_status_messages;
         };
 
+15. In the project settings, add the "BIULD_SSL"
 
 Done.
