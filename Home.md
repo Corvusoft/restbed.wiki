@@ -6,7 +6,7 @@ Please use this space to describe your project in as much or as little detail as
 *  Link - Where is the source located?
 *  Join - How can others help with the project?
 
-Together we can build strong communities around our passion.
+Together we can build strong communities around our projects.
 
 ## Projects
 
